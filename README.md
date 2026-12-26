@@ -11,5 +11,3 @@ Older token extensions no longer work properly. Because of changes on Discord, m
 Open the extension and log in with your token.
 
 ![Discord Token Login Popup](assets/popup-preview.png)
-
-*(No VirusTotal link included because it is open source; you can review all files in a 30-second check.)*
